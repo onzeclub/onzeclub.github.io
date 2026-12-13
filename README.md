@@ -22,12 +22,21 @@ La página no necesita programas ni servidor: son archivos comunes (HTML, CSS y 
 ## Link directo a una camiseta
 
 Cada camiseta tiene su propio link, que sirve para historias o para responder un DM:
-`https://<dirección-de-la-página>/#camisa-<id>`, por ejemplo `#camisa-flamengo-i-2025`.
+`https://<dirección-de-la-página>/#camisa-<id>`, por ejemplo `#camisa-flamengo-i-2026`.
 
 ## Cómo funciona "Comprar pelo Instagram"
 
 Instagram no permite abrir un mensaje directo con el texto ya escrito. Por eso el botón hace dos cosas a la vez: copia el mensaje y abre el direct de @onze.11club. El cliente solo tiene que pegarlo y enviarlo. Un ejemplo de mensaje:
 
-> Boa tarde! Tenho interesse na Camisa I do Flamengo (temporada 2025), tamanho G. Ainda tem disponível?
+> Boa tarde! Tenho interesse na Camisa I do Flamengo (temporada 2026), tamanho G. Ainda tem disponível?
 
 El saludo cambia solo según la hora: Bom dia, Boa tarde o Boa noite.
+
+## Textos de Dúvidas, garantías y política
+
+Están en `index.html`:
+
+- **Perguntas frequentes:** buscá `sanfona__item`. Cada pregunta es un bloque; para agregar una, copiá un bloque entero y cambiá el texto y los `id` (`p-...` y `r-...`).
+- **Garantías:** buscá `garantias`.
+- **Política de troca e devolução:** buscá `politica__lista`.
+- **Plazo de entrega:** aparece en tres lugares (preguntas, garantías y la ficha de cada camisa): buscá `15 dias`.

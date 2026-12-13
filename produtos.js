@@ -17,7 +17,7 @@
 */
 window.ONZE_CONFIG = {
   instagram: 'onze.11club',
-  preco: 129.99,
+  preco: 134.90,
   tamanhos: [
     { br: 'P',  intl: 'S'   },
     { br: 'M',  intl: 'M'   },
@@ -31,12 +31,12 @@ window.ONZE_CONFIG = {
 
 window.ONZE_PRODUTOS = [
   {
-    id: 'flamengo-i-2025',
+    id: 'flamengo-i-2026',
     clube: 'Flamengo',
     liga: 'Brasileirão',
     linha: 'atual',
     modelo: 'Camisa I',
-    temporada: '2025',
+    temporada: '2026',
     destaque: true,
     busca: ['mengão', 'mengao', 'fla', 'rubro-negro', 'adidas'],
     fotos: [
@@ -46,12 +46,12 @@ window.ONZE_PRODUTOS = [
     ],
   },
   {
-    id: 'palmeiras-i-2025',
+    id: 'palmeiras-i-2026',
     clube: 'Palmeiras',
     liga: 'Brasileirão',
     linha: 'atual',
     modelo: 'Camisa I',
-    temporada: '2025',
+    temporada: '2026',
     destaque: true,
     busca: ['verdão', 'verdao', 'porco', 'puma'],
     fotos: [
@@ -61,12 +61,12 @@ window.ONZE_PRODUTOS = [
     ],
   },
   {
-    id: 'corinthians-i-2025',
+    id: 'corinthians-i-2026',
     clube: 'Corinthians',
     liga: 'Brasileirão',
     linha: 'atual',
     modelo: 'Camisa I',
-    temporada: '2025',
+    temporada: '2026',
     destaque: false,
     busca: ['timão', 'timao', 'corintians', 'nike'],
     fotos: [
@@ -75,12 +75,12 @@ window.ONZE_PRODUTOS = [
     ],
   },
   {
-    id: 'barcelona-i-2025-26',
+    id: 'barcelona-i-2026',
     clube: 'Barcelona',
     liga: 'La Liga',
     linha: 'atual',
     modelo: 'Camisa I',
-    temporada: '2025/26',
+    temporada: '2026',
     destaque: true,
     busca: ['barça', 'barca', 'fc barcelona', 'blaugrana', 'nike', 'espanha'],
     fotos: [
@@ -90,12 +90,12 @@ window.ONZE_PRODUTOS = [
     ],
   },
   {
-    id: 'como-ii-2025-26',
+    id: 'como-ii-2026',
     clube: 'Como',
     liga: 'Serie A',
     linha: 'atual',
     modelo: 'Camisa II',
-    temporada: '2025/26',
+    temporada: '2026',
     destaque: false,
     busca: ['como 1907', 'itália', 'italia', 'adidas', 'branca'],
     fotos: [
