@@ -58,6 +58,7 @@ window.ONZE_PRODUTOS = [
     busca: ['verdão', 'verdao', 'porco', 'puma'],
     fotos: [
       { src: 'img/produtos/palmeiras-frente.webp', w: 1000, h: 1000, ajuste: 'cover',  alt: 'Camisa I do Palmeiras no manequim, frente' },
+      { src: 'img/produtos/palmeiras-costas.webp', w: 1000, h: 1000, ajuste: 'cover',  alt: 'Camisa I do Palmeiras no manequim, costas' },
       { src: 'img/produtos/palmeiras-patrocinio.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Escudo do Palmeiras, logo da Puma e patrocínio' },
       { src: 'img/produtos/palmeiras-gola.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Gola listrada e escudo do Palmeiras' },
     ],
