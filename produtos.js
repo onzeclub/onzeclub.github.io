@@ -42,7 +42,9 @@ window.ONZE_PRODUTOS = [
     fotos: [
       { src: 'img/produtos/flamengo-1.webp', w: 687, h: 853, ajuste: 'contain', alt: 'Camisa I do Flamengo, frente' },
       { src: 'img/produtos/flamengo-2.webp', w: 699, h: 847, ajuste: 'contain', alt: 'Camisa I do Flamengo, costas' },
-      { src: 'img/produtos/flamengo-3.webp', w: 910, h: 847, ajuste: 'cover',   alt: 'Escudo bordado e gola da camisa do Flamengo' },
+      { src: 'img/produtos/flamengo-escudo.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Escudo do Flamengo bordado, com a estrela dourada' },
+      { src: 'img/produtos/flamengo-gola.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Gola polo preta e vermelha da camisa do Flamengo' },
+      { src: 'img/produtos/flamengo-logo.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Logo da adidas bordado na faixa vermelha' },
     ],
   },
   {
@@ -55,9 +57,9 @@ window.ONZE_PRODUTOS = [
     destaque: true,
     busca: ['verdão', 'verdao', 'porco', 'puma'],
     fotos: [
-      { src: 'img/produtos/palmeiras-1.webp', w: 718, h: 743, ajuste: 'contain', alt: 'Camisa I do Palmeiras, frente' },
-      { src: 'img/produtos/palmeiras-2.webp', w: 895, h: 839, ajuste: 'contain', alt: 'Camisa I do Palmeiras, costas' },
-      { src: 'img/produtos/palmeiras-3.webp', w: 920, h: 912, ajuste: 'cover',   alt: 'Escudo do Palmeiras bordado na camisa' },
+      { src: 'img/produtos/palmeiras-frente.webp', w: 1000, h: 1000, ajuste: 'cover',  alt: 'Camisa I do Palmeiras no manequim, frente' },
+      { src: 'img/produtos/palmeiras-patrocinio.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Escudo do Palmeiras, logo da Puma e patrocínio' },
+      { src: 'img/produtos/palmeiras-gola.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Gola listrada e escudo do Palmeiras' },
     ],
   },
   {
@@ -86,7 +88,8 @@ window.ONZE_PRODUTOS = [
     fotos: [
       { src: 'img/produtos/barcelona-1.webp', w: 590, h: 565, ajuste: 'contain', alt: 'Camisa I do Barcelona, frente' },
       { src: 'img/produtos/barcelona-2.webp', w: 562, h: 596, ajuste: 'contain', alt: 'Camisa I do Barcelona, costas' },
-      { src: 'img/produtos/barcelona-3.webp', w: 602, h: 691, ajuste: 'cover',   alt: 'Camisa do Barcelona sobre um carro vermelho' },
+      { src: 'img/produtos/barcelona-escudo.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Escudo do Barcelona na camisa listrada' },
+      { src: 'img/produtos/barcelona-logo.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Logo da Nike dourado bordado' },
     ],
   },
   {
@@ -144,8 +147,10 @@ window.ONZE_PRODUTOS = [
     destaque: false,
     busca: ['bayern', 'munique', 'munchen', 'münchen', 'alemanha', 'adidas', 'vermelha'],
     fotos: [
-      { src: 'img/produtos/bayern-1.webp', w: 661, h: 756, ajuste: 'contain', alt: 'Camisa I do Bayern de Munique, frente' },
-      { src: 'img/produtos/bayern-2.webp', w: 483, h: 554, ajuste: 'contain', alt: 'Camisa I do Bayern de Munique, costas' },
+      { src: 'img/produtos/bayern-frente.webp', w: 1000, h: 1000, ajuste: 'cover',  alt: 'Camisa I do Bayern de Munique no manequim, frente' },
+      { src: 'img/produtos/bayern-costas.webp', w: 1000, h: 1000, ajuste: 'cover',  alt: 'Camisa I do Bayern de Munique no manequim, costas' },
+      { src: 'img/produtos/bayern-escudo.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Escudo do Bayern com cinco estrelas douradas' },
+      { src: 'img/produtos/bayern-logo.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Logo da adidas bordado na camisa vermelha' },
     ],
   },
   {
@@ -192,6 +197,8 @@ window.ONZE_PRODUTOS = [
     fotos: [
       { src: 'img/produtos/espanha-1.webp', w: 623, h: 798, ajuste: 'contain', alt: 'Camisa II da Espanha, branca, frente' },
       { src: 'img/produtos/espanha-2.webp', w: 430, h: 590, ajuste: 'contain', alt: 'Camisa II da Espanha, costas' },
+      { src: 'img/produtos/espanha-escudo.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Escudo da Espanha em grená sobre a camisa branca' },
+      { src: 'img/produtos/espanha-logo.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Trevo da adidas e a textura do tecido' },
     ],
   },
   {
@@ -207,6 +214,8 @@ window.ONZE_PRODUTOS = [
     fotos: [
       { src: 'img/produtos/franca-1.webp', w: 386, h: 534, ajuste: 'contain', alt: 'Camisa II da França, verde-água, frente' },
       { src: 'img/produtos/franca-2.webp', w: 388, h: 534, ajuste: 'contain', alt: 'Camisa II da França, costas' },
+      { src: 'img/produtos/franca-escudo.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Escudo da França com o galo e duas estrelas' },
+      { src: 'img/produtos/franca-logo.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Logo da Nike na camisa verde-água' },
     ],
   },
 ];
