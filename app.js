@@ -356,6 +356,13 @@
     const m = location.hash.match(/^#camisa-(.+)$/);
     if (m) return abrir(decodeURIComponent(m[1]), { trocarHash: false });
     if (location.hash === '#politica') abrirDialogo(politica);
+    if (location.hash === '#retro') {
+      // atalho do menu: mostra só as retrô
+      estado.linha = 'retro'; estado.liga = 'Todas';
+      renderLinha(); renderLigas(); renderCards(true);
+      history.replaceState(null, '', location.pathname + location.search);
+      irPara('#colecao');
+    }
   }
   window.addEventListener('hashchange', abrirPeloHash);
 
