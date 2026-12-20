@@ -145,7 +145,7 @@
   const origemFoco = new Map();
 
   /* ---------- contador de visitas (GoatCounter) ---------- */
-  function contar(path, title) {
+  function registrar(path, title) {
     // se o contador não carregou ou foi bloqueado, a loja segue normal
     const enviar = () => {
       try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path, title, event: true }); } catch (_) { /* ignora */ }
@@ -266,7 +266,7 @@
     $('#ficha-erro').textContent = '';
     $('.tam').classList.remove('erro');
     abrirDialogo(ficha);
-    contar('ver-' + p.id, `Abriu: ${p.clube} ${p.modelo} ${p.temporada}`);
+    registrar('ver-' + p.id, `Abriu: ${p.clube} ${p.modelo} ${p.temporada}`);
     if (trocarHash) history.replaceState(null, '', '#camisa-' + p.id);
   }
 
@@ -352,7 +352,7 @@
       return;
     }
     const msg = `${saudacao()}! Tenho interesse na ${atual.modelo} ${atual.artigo || 'do'} ${atual.clube} (temporada ${atual.temporada}), tamanho ${tam.value}. Ainda tem disponível?`;
-    contar('comprar-' + atual.id, `Comprar: ${atual.clube} ${atual.modelo} ${atual.temporada}`);
+    registrar('comprar-' + atual.id, `Comprar: ${atual.clube} ${atual.modelo} ${atual.temporada}`);
     enviarDirect(msg, `Cole no direct do @${CFG.instagram} e envie.`);
   });
 
@@ -360,7 +360,7 @@
     const busca = estado.busca.trim();
     const time = busca ? busca.charAt(0).toUpperCase() + busca.slice(1) : '[nome do time]';
     const msg = `${saudacao()}! Não achei o meu time no site. Vocês conseguem a camisa do ${time}? Tamanho: [seu tamanho].`;
-    contar('encomenda', 'Encomenda: não achou o time');
+    registrar('encomenda', 'Encomenda: não achou o time');
     enviarDirect(msg, 'Cole no direct, complete o time e o tamanho e envie.');
   }
 
