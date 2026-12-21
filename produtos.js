@@ -4,12 +4,14 @@
   Para agregar una camiseta: copiá un bloque { ... } y cambiá los datos.
   - id:        sin espacios ni acentos (se usa en el link: onze.../#camisa-<id>)
   - liga:      "Brasileirão", "La Liga", "Serie A", "Premier League",
-               "Bundesliga", "Ligue 1", "Seleções" u "Outras ligas"
+               "Bundesliga", "Ligue 1", "MLS", "Seleções" u "Outras ligas"
                (el menú lateral se arma solo con las ligas que tengan camisas)
   - linha:     "atual" o "retro"
   - fotos:     la primera es la principal; la segunda aparece al pasar el mouse.
                ajuste: "contain" = foto de estudio con fondo blanco
                        "cover"   = foto ambientada o detalle (llena el cuadro)
+  - preco:     (opcional) solo si esa camiseta tiene un precio distinto, ej. preco: 150
+               Si no se pone: las "atual" usan preco y las "retro" usan precoRetro (acá abajo)
   - destaque:  true = aparece en la portada (ideal: 3)
   - busca:     otras palabras con las que la gente puede buscarla
   - artigo:    (opcional) "da" para nombres femeninos, ej. Seleção ("Camisa I da Seleção").
@@ -17,7 +19,8 @@
 */
 window.ONZE_CONFIG = {
   instagram: 'onze.11club',
-  preco: 134.90,
+  preco: 134.90,       // preço padrão
+  precoRetro: 150,     // preço de todas as retrô
   tamanhos: [
     { br: 'P',  intl: 'S'   },
     { br: 'M',  intl: 'M'   },
@@ -361,6 +364,52 @@ window.ONZE_PRODUTOS = [
       { src: 'img/produtos/chelsea2627-costas.webp', w: 787, h: 788, ajuste: 'cover', alt: 'Camisa III do Chelsea 2026/27, costas' },
       { src: 'img/produtos/chelsea2627-escudo.webp', w: 860, h: 851, ajuste: 'cover', alt: 'Leão do Chelsea bordado em amarelo' },
       { src: 'img/produtos/chelsea2627-gola.webp', w: 860, h: 853, ajuste: 'cover', alt: 'Gola com detalhe amarelo da camisa do Chelsea' },
+    ],
+  },
+  {
+    id: 'arsenal-iii-2026-27',
+    clube: 'Arsenal',
+    liga: 'Premier League',
+    linha: 'atual',
+    modelo: 'Camisa III',
+    temporada: '2026/27',
+    destaque: false,
+    busca: ['gunners', 'londres', 'inglaterra', 'premier', 'adidas', 'amarela', 'creme', 'terceira'],
+    fotos: [
+      { src: 'img/produtos/arsenal2627-frente.webp', w: 805, h: 803, ajuste: 'cover', alt: 'Camisa III do Arsenal 2026/27, amarelo-clara, no manequim, frente' },
+      { src: 'img/produtos/arsenal2627-costas.webp', w: 802, h: 803, ajuste: 'cover', alt: 'Camisa III do Arsenal 2026/27, costas' },
+      { src: 'img/produtos/arsenal2627-patrocinio.webp', w: 860, h: 855, ajuste: 'cover', alt: 'Patrocínio Emirates Fly Better e canhão do Arsenal' },
+    ],
+  },
+  {
+    id: 'manchester-city-i-2026-27',
+    clube: 'Manchester City',
+    liga: 'Premier League',
+    linha: 'atual',
+    modelo: 'Camisa I',
+    temporada: '2026/27',
+    destaque: false,
+    busca: ['city', 'man city', 'citizens', 'manchester', 'inglaterra', 'premier', 'puma', 'azul'],
+    fotos: [
+      { src: 'img/produtos/mancity2627-frente.webp', w: 803, h: 806, ajuste: 'cover', alt: 'Camisa I do Manchester City 2026/27, azul-celeste, no manequim, frente' },
+      { src: 'img/produtos/mancity2627-costas.webp', w: 805, h: 803, ajuste: 'cover', alt: 'Camisa I do Manchester City 2026/27, costas' },
+      { src: 'img/produtos/mancity2627-patrocinio.webp', w: 860, h: 835, ajuste: 'cover', alt: 'Patrocínio Etihad Airways na camisa azul-celeste' },
+    ],
+  },
+  {
+    id: 'inter-miami-iii-2026',
+    clube: 'Inter Miami',
+    liga: 'MLS',
+    linha: 'atual',
+    modelo: 'Camisa III',
+    temporada: '2026',
+    preco: 150,
+    destaque: false,
+    busca: ['miami', 'messi', 'mls', 'estados unidos', 'eua', 'adidas', 'branca', 'rosa', 'terceira'],
+    fotos: [
+      { src: 'img/produtos/intermiami2026-frente.webp', w: 803, h: 799, ajuste: 'cover', alt: 'Camisa III do Inter Miami 2026, branca, no manequim, frente' },
+      { src: 'img/produtos/intermiami2026-costas.webp', w: 804, h: 799, ajuste: 'cover', alt: 'Camisa III do Inter Miami 2026, costas' },
+      { src: 'img/produtos/intermiami2026-patrocinio.webp', w: 860, h: 860, ajuste: 'cover', alt: 'Coroa rosa do patrocínio e parte do escudo do Inter Miami' },
     ],
   },
 ];

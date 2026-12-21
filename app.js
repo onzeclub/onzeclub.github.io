@@ -6,8 +6,11 @@
   const CFG = window.ONZE_CONFIG;
   const PRODUTOS = window.ONZE_PRODUTOS;
   const IG_DM = 'https://ig.me/m/' + CFG.instagram;
-  const precoFmt = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(CFG.preco);
-  const ORDEM_LIGAS = ['Brasileirão', 'Seleções', 'Premier League', 'La Liga', 'Serie A', 'Bundesliga', 'Ligue 1', 'Outras ligas'];
+  const reais = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
+  // preço próprio da camisa, ou o padrão da linha (atual / retrô)
+  const valor = (p) => p.preco ?? (p.linha === 'retro' ? CFG.precoRetro : CFG.preco);
+  const preco = (p) => reais.format(valor(p));
+  const ORDEM_LIGAS = ['Brasileirão', 'Seleções', 'Premier League', 'La Liga', 'Serie A', 'Bundesliga', 'Ligue 1', 'MLS', 'Outras ligas'];
 
   const $ = (s, el = document) => el.querySelector(s);
   const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
@@ -32,7 +35,7 @@
         <span class="mini__foto"><img src="${tam(p.fotos[0].src, 160)}" alt="" width="${p.fotos[0].w}" height="${p.fotos[0].h}"></span>
         <span class="mini__txt">
           <span class="mini__clube">${esc(p.clube)}</span>
-          <span class="mini__meta">${esc(p.modelo)} ${esc(p.temporada)} · ${precoFmt}</span>
+          <span class="mini__meta">${esc(p.modelo)} ${esc(p.temporada)} · ${preco(p)}</span>
         </span>
         <svg class="ico mini__seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg>
       </button>
@@ -109,7 +112,7 @@
       const alt = p.fotos[1];
       return `
       <li class="card">
-        <button type="button" class="card__btn" data-abrir="${p.id}" style="--i:${i}" aria-label="${esc(p.clube)}, ${esc(subtitulo(p))}, ${precoFmt}. Ver detalhes">
+        <button type="button" class="card__btn" data-abrir="${p.id}" style="--i:${i}" aria-label="${esc(p.clube)}, ${esc(subtitulo(p))}, ${preco(p)}. Ver detalhes">
           <span class="card__foto">
             ${p.linha === 'retro' ? '<span class="card__selo">Retrô</span>' : ''}
             ${imgTag(p.fotos[0], 'card__principal' + (alt ? ' tem-alt' : ''))}
@@ -120,7 +123,7 @@
             <span class="card__clube">${esc(p.clube)}</span>
             <span class="card__modelo">${esc(subtitulo(p))}</span>
             <span class="card__rodape">
-              <span class="card__preco">${precoFmt}</span>
+              <span class="card__preco">${preco(p)}</span>
               <span class="card__ver"><span>Ver</span>${seta}</span>
             </span>
           </span>
@@ -134,6 +137,9 @@
     $('#vazio').hidden = !vazio;
     $('#vazio-termo').textContent = `“${estado.busca || estado.liga}”`;
     $('#contagem').textContent = `${lista.length} ${lista.length === 1 ? 'camisa' : 'camisas'}`;
+    const valores = lista.map(valor);
+    const menor = Math.min(...valores);
+    $('#faixa-preco').textContent = vazio ? '' : ` · ${menor === Math.max(...valores) ? '' : 'a partir de '}${reais.format(menor)}`;
   }
 
   /* ---------- ficha da camisa ---------- */
@@ -253,7 +259,7 @@
     $('#ficha-liga').textContent = p.liga;
     $('#ficha-nome').textContent = p.clube;
     $('#ficha-desc').textContent = subtitulo(p);
-    $('#ficha-preco').textContent = precoFmt;
+    $('#ficha-preco').textContent = preco(p);
     const varias = p.fotos.length > 1;
     $('#ficha-miniaturas').innerHTML = varias ? p.fotos.map((f, i) => `
       <button type="button" data-foto="${i}" aria-label="Foto ${i + 1} de ${p.fotos.length}" aria-pressed="false">

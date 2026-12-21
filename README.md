@@ -19,6 +19,12 @@ La página no necesita programas ni servidor: son archivos comunes (HTML, CSS y 
 2. En `produtos.js`, copiá un bloque `{ ... }` y cambiá los datos. Las instrucciones están arriba de todo en ese archivo.
 3. El menú de ligas, los contadores y el filtro Retrô se actualizan solos.
 
+## Cambiar precios
+
+En `produtos.js`, arriba de todo: `preco` es el de las camisetas actuales y `precoRetro` el de todas las retrô.
+Si una camiseta tiene un precio distinto, agregale una línea en su bloque: `preco: 150,`.
+Si cambia el precio más bajo, actualizá también los dos "A partir de R$ 134,90" del principio de `index.html` (es lo que se ve al compartir el link).
+
 ## Link directo a una camiseta
 
 Cada camiseta tiene su propio link, que sirve para historias o para responder un DM:
