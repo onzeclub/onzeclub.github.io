@@ -43,8 +43,8 @@ window.ONZE_PRODUTOS = [
     destaque: true,
     busca: ['mengão', 'mengao', 'fla', 'rubro-negro', 'adidas'],
     fotos: [
-      { src: 'img/produtos/flamengo-1.webp', w: 687, h: 853, ajuste: 'contain', alt: 'Camisa I do Flamengo, frente' },
-      { src: 'img/produtos/flamengo-2.webp', w: 699, h: 847, ajuste: 'contain', alt: 'Camisa I do Flamengo, costas' },
+      { src: 'img/produtos/flamengo-frente.webp', w: 805, h: 802, ajuste: 'cover', alt: 'Camisa I do Flamengo no manequim, frente' },
+      { src: 'img/produtos/flamengo-costas.webp', w: 805, h: 801, ajuste: 'cover', alt: 'Camisa I do Flamengo no manequim, costas' },
       { src: 'img/produtos/flamengo-escudo.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Escudo do Flamengo bordado, com a estrela dourada' },
       { src: 'img/produtos/flamengo-gola.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Gola polo preta e vermelha da camisa do Flamengo' },
       { src: 'img/produtos/flamengo-logo.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Logo da adidas bordado na faixa vermelha' },
@@ -76,8 +76,9 @@ window.ONZE_PRODUTOS = [
     destaque: false,
     busca: ['timão', 'timao', 'corintians', 'nike'],
     fotos: [
-      { src: 'img/produtos/corinthians-1.webp', w: 518, h: 705, ajuste: 'contain', alt: 'Camisa I do Corinthians, frente' },
-      { src: 'img/produtos/corinthians-2.webp', w: 742, h: 735, ajuste: 'cover',   alt: 'Escudo e gola da camisa do Corinthians' },
+      { src: 'img/produtos/corinthians-frente.webp', w: 796, h: 797, ajuste: 'cover', alt: 'Camisa I do Corinthians, branca, no manequim, frente' },
+      { src: 'img/produtos/corinthians-costas.webp', w: 802, h: 799, ajuste: 'cover', alt: 'Camisa I do Corinthians, branca, no manequim, costas' },
+      { src: 'img/produtos/corinthians-escudo.webp', w: 860, h: 855, ajuste: 'cover', alt: 'Escudo do Corinthians bordado na camisa branca' },
     ],
   },
   {
@@ -90,9 +91,10 @@ window.ONZE_PRODUTOS = [
     destaque: true,
     busca: ['barça', 'barca', 'fc barcelona', 'blaugrana', 'nike', 'espanha'],
     fotos: [
-      { src: 'img/produtos/barcelona-1.webp', w: 590, h: 565, ajuste: 'contain', alt: 'Camisa I do Barcelona, frente' },
-      { src: 'img/produtos/barcelona-2.webp', w: 562, h: 596, ajuste: 'contain', alt: 'Camisa I do Barcelona, costas' },
+      { src: 'img/produtos/barcelona-frente.webp', w: 802, h: 791, ajuste: 'cover', alt: 'Camisa I do Barcelona no manequim, frente' },
+      { src: 'img/produtos/barcelona-costas.webp', w: 768, h: 785, ajuste: 'cover', alt: 'Camisa I do Barcelona no manequim, costas' },
       { src: 'img/produtos/barcelona-escudo.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Escudo do Barcelona na camisa listrada' },
+      { src: 'img/produtos/barcelona-patrocinio.webp', w: 860, h: 859, ajuste: 'cover', alt: 'Patrocínio do Spotify na camisa do Barcelona' },
       { src: 'img/produtos/barcelona-logo.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Logo da Nike dourado bordado' },
     ],
   },
@@ -106,8 +108,8 @@ window.ONZE_PRODUTOS = [
     destaque: false,
     busca: ['como 1907', 'itália', 'italia', 'adidas', 'branca'],
     fotos: [
-      { src: 'img/produtos/como-1.webp', w: 900, h: 1200, ajuste: 'cover', alt: 'Camisa II do Como, branca, no cabide' },
-      { src: 'img/produtos/como-2.webp', w: 900, h: 1200, ajuste: 'cover', alt: 'Camisa II do Como vista de lado' },
+      { src: 'img/produtos/como-frente.webp', w: 790, h: 791, ajuste: 'cover', alt: 'Camisa II do Como, branca, no manequim, frente' },
+      { src: 'img/produtos/como-costas.webp', w: 799, h: 797, ajuste: 'cover', alt: 'Camisa II do Como, branca, no manequim, costas' },
       { src: 'img/produtos/como-3.webp', w: 900, h: 1200, ajuste: 'cover', alt: 'Escudo do Como e gola azul-marinho' },
     ],
   },
@@ -121,9 +123,9 @@ window.ONZE_PRODUTOS = [
     destaque: false,
     busca: ['peixe', 'santástico', 'umbro', 'listrada', 'alvinegro'],
     fotos: [
-      { src: 'img/produtos/santos-1.webp', w: 614, h: 784, ajuste: 'contain', alt: 'Camisa II do Santos, frente' },
-      { src: 'img/produtos/santos-2.webp', w: 384, h: 558, ajuste: 'contain', alt: 'Camisa II do Santos, costas' },
-      { src: 'img/produtos/santos-3.webp', w: 601, h: 601, ajuste: 'cover',  alt: 'Escudo do Santos bordado na camisa' },
+      { src: 'img/produtos/santos-frente.webp', w: 800, h: 801, ajuste: 'cover', alt: 'Camisa II do Santos no manequim, frente' },
+      { src: 'img/produtos/santos-costas.webp', w: 804, h: 797, ajuste: 'cover', alt: 'Camisa II do Santos no manequim, costas' },
+      { src: 'img/produtos/santos-escudo.webp', w: 860, h: 846, ajuste: 'cover', alt: 'Escudo do Santos bordado na camisa listrada' },
     ],
   },
   {
@@ -136,7 +138,7 @@ window.ONZE_PRODUTOS = [
     destaque: false,
     busca: ['real', 'madrid', 'merengue', 'adidas', 'verde', 'espanha'],
     fotos: [
-      { src: 'img/produtos/realmadrid-1.webp', w: 691, h: 856, ajuste: 'contain', alt: 'Camisa III do Real Madrid, verde, frente' },
+      { src: 'img/produtos/realmadrid-frente.webp', w: 809, h: 792, ajuste: 'cover', alt: 'Camisa III do Real Madrid, verde, no manequim, frente' },
       { src: 'img/produtos/realmadrid-2.webp', w: 670, h: 853, ajuste: 'contain', alt: 'Camisa III do Real Madrid, costas' },
       { src: 'img/produtos/realmadrid-3.webp', w: 904, h: 892, ajuste: 'cover',  alt: 'Escudo do Real Madrid e patrocínio na camisa verde' },
     ],
@@ -167,8 +169,8 @@ window.ONZE_PRODUTOS = [
     destaque: false,
     busca: ['seleção', 'selecao', 'seleção brasileira', 'canarinho', 'cbf', 'nike', 'amarela', 'copa'],
     fotos: [
-      { src: 'img/produtos/brasil-1.webp', w: 492, h: 623, ajuste: 'cover',  alt: 'Camisa I do Brasil, amarela, no cabide' },
-      { src: 'img/produtos/brasil-2.webp', w: 282, h: 428, ajuste: 'contain', alt: 'Camisa I do Brasil, costas' },
+      { src: 'img/produtos/brasil-frente.webp', w: 798, h: 797, ajuste: 'cover', alt: 'Camisa I do Brasil, amarela, no manequim, frente' },
+      { src: 'img/produtos/brasil-costas.webp', w: 798, h: 793, ajuste: 'cover', alt: 'Camisa I do Brasil, amarela, no manequim, costas' },
       { src: 'img/produtos/brasil-3.webp', w: 554, h: 554, ajuste: 'cover',  alt: 'Escudo da CBF bordado na camisa amarela' },
     ],
   },
@@ -183,8 +185,8 @@ window.ONZE_PRODUTOS = [
     destaque: false,
     busca: ['afa', 'albiceleste', 'messi', 'adidas', 'copa'],
     fotos: [
-      { src: 'img/produtos/argentina-1.webp', w: 624, h: 786, ajuste: 'contain', alt: 'Camisa I da Argentina, frente' },
-      { src: 'img/produtos/argentina-2.webp', w: 425, h: 577, ajuste: 'contain', alt: 'Camisa I da Argentina, costas' },
+      { src: 'img/produtos/argentina-frente.webp', w: 799, h: 795, ajuste: 'cover', alt: 'Camisa I da Argentina no manequim, frente' },
+      { src: 'img/produtos/argentina-costas.webp', w: 803, h: 796, ajuste: 'cover', alt: 'Camisa I da Argentina no manequim, costas' },
       { src: 'img/produtos/argentina-3.webp', w: 591, h: 596, ajuste: 'cover',  alt: 'Escudo da AFA com três estrelas' },
     ],
   },
@@ -199,8 +201,8 @@ window.ONZE_PRODUTOS = [
     destaque: false,
     busca: ['espanha', 'españa', 'espana', 'la roja', 'adidas', 'branca', 'copa'],
     fotos: [
-      { src: 'img/produtos/espanha-1.webp', w: 623, h: 798, ajuste: 'contain', alt: 'Camisa II da Espanha, branca, frente' },
-      { src: 'img/produtos/espanha-2.webp', w: 430, h: 590, ajuste: 'contain', alt: 'Camisa II da Espanha, costas' },
+      { src: 'img/produtos/espanha-frente.webp', w: 801, h: 802, ajuste: 'cover', alt: 'Camisa II da Espanha, branca, no manequim, frente' },
+      { src: 'img/produtos/espanha-costas.webp', w: 804, h: 796, ajuste: 'cover', alt: 'Camisa II da Espanha, branca, no manequim, costas' },
       { src: 'img/produtos/espanha-escudo.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Escudo da Espanha em grená sobre a camisa branca' },
       { src: 'img/produtos/espanha-logo.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Trevo da adidas e a textura do tecido' },
     ],
@@ -216,8 +218,8 @@ window.ONZE_PRODUTOS = [
     destaque: false,
     busca: ['frança', 'franca', 'france', 'les bleus', 'nike', 'verde-água', 'copa'],
     fotos: [
-      { src: 'img/produtos/franca-1.webp', w: 386, h: 534, ajuste: 'contain', alt: 'Camisa II da França, verde-água, frente' },
-      { src: 'img/produtos/franca-2.webp', w: 388, h: 534, ajuste: 'contain', alt: 'Camisa II da França, costas' },
+      { src: 'img/produtos/franca-frente.webp', w: 796, h: 790, ajuste: 'cover', alt: 'Camisa II da França, verde-água, no manequim, frente' },
+      { src: 'img/produtos/franca-costas.webp', w: 802, h: 799, ajuste: 'cover', alt: 'Camisa II da França, verde-água, no manequim, costas' },
       { src: 'img/produtos/franca-escudo.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Escudo da França com o galo e duas estrelas' },
       { src: 'img/produtos/franca-logo.webp', w: 860, h: 860, ajuste: 'cover',  alt: 'Logo da Nike na camisa verde-água' },
     ],
