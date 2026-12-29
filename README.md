@@ -22,8 +22,8 @@ La página no necesita programas ni servidor: son archivos comunes (HTML, CSS y 
 ## Cambiar precios
 
 En `produtos.js`, arriba de todo: `preco` es el de las camisetas actuales y `precoRetro` el de todas las retrô.
-Si una camiseta tiene un precio distinto, agregale una línea en su bloque: `preco: 150,`.
-Si cambia el precio más bajo, actualizá también los dos "A partir de R$ 134,90" del principio de `index.html` (es lo que se ve al compartir el link).
+Si una camiseta tiene un precio distinto, agregale una línea en su bloque: `preco: 179.90,`.
+Si cambia el precio más bajo, actualizá también los dos "A partir de R$ 144,90" del principio de `index.html` (es lo que se ve al compartir el link).
 
 ## Link directo a una camiseta
 

@@ -10,7 +10,7 @@
   - fotos:     la primera es la principal; la segunda aparece al pasar el mouse.
                ajuste: "contain" = foto de estudio con fondo blanco
                        "cover"   = foto ambientada o detalle (llena el cuadro)
-  - preco:     (opcional) solo si esa camiseta tiene un precio distinto, ej. preco: 150
+  - preco:     (opcional) solo si esa camiseta tiene un precio distinto, ej. preco: 179.90
                Si no se pone: las "atual" usan preco y las "retro" usan precoRetro (acá abajo)
   - destaque:  true = aparece en la portada (ideal: 3)
   - busca:     otras palabras con las que la gente puede buscarla
@@ -19,8 +19,8 @@
 */
 window.ONZE_CONFIG = {
   instagram: 'onze.11club',
-  preco: 134.90,       // preço padrão
-  precoRetro: 150,     // preço de todas as retrô
+  preco: 144.90,       // preço padrão
+  precoRetro: 179.90,     // preço de todas as retrô
   tamanhos: [
     { br: 'P',  intl: 'S'   },
     { br: 'M',  intl: 'M'   },
@@ -405,7 +405,7 @@ window.ONZE_PRODUTOS = [
     linha: 'atual',
     modelo: 'Camisa III',
     temporada: '2026',
-    preco: 150,
+    preco: 179.90,
     destaque: false,
     busca: ['miami', 'messi', 'mls', 'estados unidos', 'eua', 'adidas', 'branca', 'rosa', 'terceira'],
     fotos: [
