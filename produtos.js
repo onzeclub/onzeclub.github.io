@@ -198,6 +198,7 @@ window.ONZE_PRODUTOS = [
     modelo: 'Camisa II',
     temporada: '2026',
     artigo: 'da',
+    preco: 179.90,
     destaque: false,
     busca: ['espanha', 'españa', 'espana', 'la roja', 'adidas', 'branca', 'copa'],
     fotos: [
